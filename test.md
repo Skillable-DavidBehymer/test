@@ -14,18 +14,7 @@ lab:
 
 # Agile Planning and Portfolio Management with Azure Boards
 
-In this lab, you'll learn about the agile planning and portfolio management tools and processes provided by Azure Boards and how they can help you quickly plan, manage, and track work across your entire team. You'll explore the product backlog, sprint backlog, and task boards that can track the flow of work during an iteration. We'll also look at the enhanced tools in this release to scale for larger teams and organizations.
-
-You will learn how to:
-
-- Manage teams, areas, and iterations.
-- Manage work items.
-- Manage sprints and capacity.
-- Customize Kanban boards.
-- Define dashboards.
-- Customize team process.
-
-This lab takes approximately **60** minutes to complete.
+This is a test by David 4/2/2026 at 2:49pm.
 
 ## Before you start
 
